@@ -1,0 +1,213 @@
+/* =====================================================
+   RESET & GLOBAL
+===================================================== */
+body {
+    margin: 0;
+    font-family: "Poppins", Arial, sans-serif;
+    background-color: #fffafc;
+    color: #5a3d46;
+}
+
+/* =====================================================
+   CONTAINER / LAYOUT
+===================================================== */
+.container {
+    max-width: 900px;
+    margin: auto;
+    padding: 50px 20px;
+    overflow-x: auto; /* koleksi 1 baris */
+}
+
+/* =====================================================
+   HEADER
+===================================================== */
+.header {
+    text-align: center;
+    padding: 50px 20px;
+    background: linear-gradient(to bottom, #ffe6f0, #fff);
+}
+
+.brand {
+    font-size: 36px;
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+}
+
+.tagline {
+    font-size: 14px;
+    color: #8b5c6c;
+}
+
+/* =====================================================
+   NAVBAR
+===================================================== */
+.navbar {
+    background-color: #fbd6e3;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 15px 0;
+    margin: 0;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #6b3f4f;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.navbar a:hover {
+    color: #b04a6f;
+}
+
+/* =====================================================
+   BERANDA
+===================================================== */
+.intro {
+    text-align: center;
+}
+
+.intro h2 {
+    margin-bottom: 25px;
+}
+
+.image-box {
+    margin-bottom: 25px;
+}
+
+.produk {
+    width: 200px;
+    border-radius: 50%;
+    box-shadow: 0 8px 18px rgba(0,0,0,0.15);
+}
+
+.intro p {
+    font-size: 15px;
+    line-height: 1.8;
+    max-width: 700px;
+    margin: auto;
+}
+
+/* =====================================================
+   KOLEKSI PRODUK
+===================================================== */
+.koleksi {
+    text-align: center;
+}
+
+.koleksi h2 {
+    margin-bottom: 10px;
+}
+
+.subtext {
+    font-size: 14px;
+    color: #8b5c6c;
+    margin-bottom: 40px;
+}
+
+/* GRID 1 BARIS */
+.produk-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 25px;
+}
+
+.produk-card {
+    background-color: #ffffff;
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 0 8px 18px rgba(0,0,0,0.1);
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.produk-card:hover {
+    transform: translateY(-5px);
+}
+
+.produk-card img {
+    width: 100%;
+    border-radius: 15px;
+    margin-bottom: 15px;
+}
+
+.produk-card h3 {
+    margin: 10px 0 5px;
+    color: #5a3d46;
+}
+
+.harga {
+    font-weight: bold;
+    color: #b04a6f;
+}
+
+/* =====================================================
+   TENTANG KAMI
+===================================================== */
+.about {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.about .text {
+    max-width: 750px;
+    margin: 0 auto 20px;
+    text-align: justify;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+.highlight {
+    margin-top: 35px;
+    font-style: italic;
+    color: #b04a6f;
+}
+
+/* =====================================================
+   CARA PESAN
+===================================================== */
+.cara-pesan {
+    text-align: center;
+}
+
+.langkah-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.langkah-card {
+    background: #ffffff;
+    border-radius: 20px;
+    padding: 25px 20px;
+    box-shadow: 0 8px 18px rgba(0,0,0,0.08);
+}
+
+.step-title {
+    margin-bottom: 10px;
+    font-size: 17px;
+    font-weight: 600;
+    color: #b04a6f;
+}
+
+.langkah-card p {
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* =====================================================
+   FOOTER
+===================================================== */
+.footer {
+    background-color: #fbd6e3;
+    text-align: center;
+    padding: 20px;
+    font-size: 13px;
+    color: #6b3f4f;
+}
